@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rust-mcp-server-readiness"
+version = "0.1.0"
+description = "Offline Python simulation of Rust MCP server readiness: tool schema validation, stdio vs Streamable HTTP scoring, security gates that cap the verdict (standard library only)."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.setuptools]
+packages = ["rust_mcp_server_readiness"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
